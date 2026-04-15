@@ -1,0 +1,13 @@
+board_follower_node:
+  ros__parameters:
+    pose_topic: /robot_09/board_pose
+    cmd_vel_topic: /robot_09/cmd_vel
+    target_distance: 0.65
+    k_linear: 0.8
+    k_angular: 2.0
+    max_linear_speed: 0.15
+    max_angular_speed: 0.6
+    x_deadband: 0.02
+    z_deadband: 0.03
+    lost_timeout: 0.5
+    control_rate: 10.0
